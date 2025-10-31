@@ -1,0 +1,361 @@
+body {
+    font-family: 'Poppins', sans-serif;  
+    background-color: #ffffff;           
+    color: #1E1E1E;                     
+    margin: 0;
+    padding: 0;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Bebas Neue', sans-serif; 
+    color: #1E1E1E;                        
+  }
+
+
+  :root{
+    --site-bg:#0f1113;
+    --site-panel:#262626;
+    --site-text:#cfcfcf;
+    --site-accent:#0ea5e9;
+    --sl-blue: #168FE5;
+    --sl-purple: #2718E5;
+    --sl-white: #FFFFFF;
+    --sl-orange: #E58E18;
+    --sl-black: #1E1E1E;
+    --sl-gray: #4A4A4A;
+    --font-bebas: 'Bebas Neue', sans-serif;
+    --font-poppins: 'Poppins', sans-serif;
+  }
+  body.site-body{
+    background:var(--site-bg);
+    color:var(--site-text);
+  }
+
+    /* Header & Footer */
+  .site-header, .site-footer{
+    background:var(--site-panel);
+    padding:18px 24px;
+  }
+  .site-brand{
+    font-weight:800;
+    letter-spacing:1px;
+    color:whitesmoke;
+    font-size:1.4rem;
+  }
+  .site-brand .accent{ color:var(--site-accent); }
+  .site-header .site-nav a, .site-footer a{
+    color:#e6e6e6;
+    text-decoration:none;
+    font-weight:500;
+    margin:0 12px;
+  }
+  .site-header .site-cart{ font-size:20px; }
+  .site-footer{
+    padding:36px 24px;
+    color:#9a9a9a;
+  }
+  .site-footer h5{ color:whitesmoke; font-weight:800; }
+  .site-footer .divider{ border-top:1px solid rgba(255,255,255,0.05); margin-top:28px; }
+  @media (max-width:768px){
+    .site-header .site-nav{ display:none; }
+  }
+
+  .redes-sociales{
+    color: var(--site-accent);
+
+  }
+  /* Fin Header & Footer */  
+
+  /* Card */
+  .card {
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+  }
+  .card-img-top {
+    height: 200px;
+    object-fit: cover;
+  }
+  .price {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2718E5;
+  }
+  .btn-agregar {
+    background-color: #168FE5;
+    border: none;
+    color: #FFFFFF;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: background-color 0.2s;
+  }
+  .btn-agregar:hover {
+    background-color: #168FE5;
+  }
+  /* Fin Card*/
+
+  /* Carrusel y nosotros*/
+  body {
+    font-family: var(--font-poppins);
+    background-color: var(--sl-white);
+    color: var(--sl-black);
+    overflow-x: hidden;
+}
+
+/* --- Estilos Generales de Sección --- */
+.section-title {
+  font-family: var(--font-bebas);
+  color: var(--sl-black);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  letter-spacing: 0.02em;
+  margin-bottom: 1rem;
+}
+.section-title span { color: var(--sl-blue); }
+.section-subtitle {
+  font-family: var(--font-poppins);
+  color: var(--sl-gray);
+  font-size: 1.125rem;
+}
+.bg-dark {
+  background-color: var(--sl-black) !important;
+}
+.bg-dark .section-title, .bg-dark .section-subtitle { color: var(--sl-white); }
+.bg-dark .section-title span { color: var(--sl-blue); }
+
+
+
+/* --- Tarjeta de Producto --- */
+.product-card {
+  border: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.product-card-img {
+  height: 300px;
+  object-fit: cover;
+}
+.product-card .card-title {
+  font-family: var(--font-poppins);
+  font-weight: 600;
+}
+.product-card .card-text {
+  font-family: var(--font-bebas);
+  font-size: 1.75rem;
+  color: var(--sl-purple);
+}
+
+/* --- Carrusel de Productos --- */
+#productCarousel .carousel-control-prev,
+#productCarousel .carousel-control-next {
+  width: auto;
+  background-color: rgba(30, 30, 30, 0.2);
+  border-radius: 8px;
+  margin: 0 1rem;
+}
+
+#productCarousel .carousel-control-prev-icon,
+#productCarousel .carousel-control-next-icon {
+  filter: brightness(0) invert(1); 
+}
+
+/* --- Sección "Sobre SportLegend" --- */
+.about-text {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+}
+.stat-box, .stat-box-secondary {
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  text-align: center;
+}
+.stat-box { background-color: rgba(22, 143, 229, 0.2); }
+.stat-box-secondary { background-color: rgba(229, 142, 24, 0.2); }
+.stat-box h3, .stat-box-secondary h3 {
+  font-family: var(--font-bebas);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+.stat-box h3 { color: var(--sl-blue); }
+.stat-box-secondary h3 { color: var(--sl-orange); }
+.stat-box p, .stat-box-secondary p { margin: 0; font-size: 0.875rem; }
+  /*Fin carrusel y nosotros*/
+
+  /* banner*/
+.hero{
+  background-color: var(--sl-purple);
+}
+.text-section {
+  width: 55%;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.badge::before {
+  content: "⚽";
+  margin-right: 8px;
+}
+
+h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+  line-height: 1.1;
+  color: var(--sl-white);
+  font-family: var(--font-bebas);
+}
+
+p {
+  font-size: 1rem;
+  margin-bottom: 30px;
+  color: var(--sl-white);
+  font-family: var(--font-poppins);
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background-color: #e79b32;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1rem;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #ffb84d;
+}
+
+.btn-outline {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: #1536d1;
+}
+
+.features {
+  display: flex;
+  gap: 30px;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  color: var(--sl-white);
+  font-family: var(--font-poppins);
+}
+
+.features div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.features div::before {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.features div:nth-child(1)::before {
+  content: "🚚";
+}
+
+.features div:nth-child(2)::before {
+  content: "🛡️";
+}
+
+.features div:nth-child(3)::before {
+  content: "💳";
+}
+
+.image-section {
+  position: relative;
+  width: 40%;
+}
+
+.image-section img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.tag {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #e79b32;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tag::before {
+  content: "⭐";
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text-section,
+  .image-section {
+    width: 100%;
+  }
+
+  .image-section {
+    margin-top: 30px;
+  }
+}
+  /* fin banner*/
+
+  /* Formulario */
+  .btn-form{
+    background-color: #168FE5;
+    border: none;
+    color: #FFFFFF;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: background-color 0.2s;
+  }
+  .btn-form:hover {
+    background-color: #168FE5;
+  }
+
+  .titulo-contacto{
+    color: #168FE5;
+  }
+  /* Fin formulario*/

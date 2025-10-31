@@ -1,0 +1,38 @@
+:root{
+  --site-bg:#0f1113;
+  --site-panel:#262626;
+  --site-text:#cfcfcf;
+  --site-accent:#0ea5e9;
+}
+body.site-body{
+  background:var(--site-bg);
+  color:var(--site-text);
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+.site-header, .site-footer{
+  background:var(--site-panel);
+  padding:18px 24px;
+}
+.site-brand{
+  font-weight:800;
+  letter-spacing:1px;
+  color:whitesmoke;
+  font-size:1.4rem;
+}
+.site-brand .accent{ color:var(--site-accent); }
+.site-header .site-nav a, .site-footer a{
+  color:#e6e6e6;
+  text-decoration:none;
+  font-weight:500;
+  margin:0 12px;
+}
+.site-header .site-cart{ font-size:20px; }
+.site-footer{
+  padding:36px 24px;
+  color:#9a9a9a;
+}
+.site-footer h5{ color:whitesmoke; font-weight:800; }
+.site-footer .divider{ border-top:1px solid rgba(255,255,255,0.05); margin-top:28px; }
+@media (max-width:768px){
+  .site-header .site-nav{ display:none; }
+}
